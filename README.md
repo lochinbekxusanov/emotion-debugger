@@ -1,64 +1,62 @@
 # 🐛 Emotion Debugger
 
-## Muammo
-Ko'pchilik odamlar, ayniqsa yosh mutaxassislar va talabalar, o'z hissiy holatini (stress, charchoq, xavotir) o'z vaqtida anglay olmaydi va sababini tushunmaydi. Bu esa vaqt o'tishi bilan mental sog'liqqa salbiy ta'sir qiladi.
+## Problem
+Many people, especially young professionals and students, fail to recognize their emotional state (stress, burnout, anxiety) in time and don't understand its root cause. Over time, this negatively affects mental health.
 
-## Yechim
-**Emotion Debugger** — dasturchilar kod xatosini debug qilgani kabi, foydalanuvchiga o'z hissiy holatini "debug qilish" imkonini beruvchi veb-ilova. Foydalanuvchi hozirgi kayfiyatini oddiy matn shaklida yozadi, tizim uni tahlil qilib, "error type", "stack trace" va amaliy "fix" (tavsiya) shaklida natija chiqaradi.
+## Solution
+**Emotion Debugger** is a web app that lets you "debug" your emotions the same way developers debug code. The user describes their current mood in plain text, and the system analyzes it to produce an "error type," a "stack trace," and an actionable "fix" (recommendation).
 
-## Xususiyatlar
-- ✅ Matn asosida hissiy holatni tahlil qilish
-- ✅ Kompilyator uslubidagi animatsion natija (stack trace)
-- ✅ Har bir "xato" uchun amaliy tavsiyalar
-- ✅ To'liq responsive dizayn (mobil/desktop)
-- ✅ Frontend + Backend integratsiyasi
+## Features
+- ✅ Text-based emotional state analysis
+- ✅ Compiler-style animated output (stack trace)
+- ✅ Practical, actionable fixes for each detected "error"
+- ✅ Fully responsive design (mobile & desktop)
+- ✅ Frontend + Backend integration
 
-## Texnologiyalar
+## Tech Stack
 - **Frontend:** HTML, CSS, Vanilla JavaScript
 - **Backend:** Node.js, Express.js
-- **Tahlil:** Kalit so'zlarga asoslangan qoida-tizimi (rule-based NLP)
+- **Analysis:** Keyword-based rule engine (rule-based NLP)
 
-## Loyiha strukturasi
-```
+## Project Structure
 emotion-debugger/
 ├── frontend/
-│   ├── index.html
-│   ├── style.css
-│   └── script.js
+│ ├── index.html
+│ ├── style.css
+│ └── script.js
 ├── backend/
-│   ├── server.js
-│   ├── analyzer.js
-│   └── package.json
+│ ├── server.js
+│ ├── analyzer.js
+│ └── package.json
 ├── README.md
 └── .gitignore
-```
 
-## O'rnatish va ishga tushirish
+## Installation & Setup
 
 ```bash
-git clone <repo-link>
+git clone https://github.com/lochinbekxusanov/emotion-debugger.git
 cd emotion-debugger/backend
 npm install
 npm start
 ```
 
-Server ishga tushgach, brauzerda oching:
-```
+Once the server is running, open in your browser:
+
 http://localhost:5000
-```
+The frontend is served automatically through the backend — no separate server needed.
 
-Frontend backend orqali avtomatik serve qilinadi (alohida server kerak emas).
+## How It Works
+1. The user describes their current emotional state in plain text
+2. They click "Run Debugger"
+3. The backend analyzes the text and identifies the matching "error type"
+4. The result is displayed as an animated terminal output: error type → stack trace → suggested fixes
 
-## Ishlash tartibi
-1. Foydalanuvchi hozirgi holatini matn shaklida yozadi
-2. "Run Debugger" tugmasi bosiladi
-3. Backend matnni tahlil qilib, mos "xato turi"ni aniqlaydi
-4. Natija terminal uslubida animatsiya bilan chiqariladi: xato turi → stack trace → tavsiyalar
+## Future Improvements
+- Integration with a real AI/LLM API (Claude, GPT) for deeper analysis
+- User history and mood-progress charts
+- Multi-language support
 
-## Kelajakdagi rivojlanish
-- Real AI/LLM API (Claude, GPT) bilan integratsiya orqali chuqurroq tahlil
-- Foydalanuvchi tarixi va progress grafiklari
-- Ko'p tilli qo'llab-quvvatlash
+## Team
+Hack Devengers 1.0 — [Lochinbek Xusanov]
 
-## Jamoa
-Hack Devengers 1.0 — [jamoa a'zolarini shu yerga yozing]
+

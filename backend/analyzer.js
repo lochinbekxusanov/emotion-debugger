@@ -1,7 +1,7 @@
 const RULES = [
   {
     id: "BURNOUT",
-    keywords: ["charchadim", "charchoq", "toliqdim", "holdan toydim", "tired", "exhausted", "burnout", "burned out", "no energy", "kuch yoq"],
+    keywords: ["tired", "exhausted", "burnout", "burned out", "no energy", "worn out", "drained", "fatigued"],
     errorType: "BurnoutException",
     severity: "HIGH",
     trace: [
@@ -10,14 +10,14 @@ const RULES = [
       "at Patience.handle() — irritability threshold exceeded"
     ],
     fixes: [
-      "7-8 soat uzluksiz uyqu rejimini tiklang",
-      "Kuniga 20 daqiqa ekrandan uzoqda dam oling",
-      "Bugungi vazifalar ro'yxatini 50% ga qisqartiring"
+      "Aim for 7-8 hours of uninterrupted sleep",
+      "Take a 20-minute screen-free break each day",
+      "Cut today's task list by 50%"
     ]
   },
   {
     id: "ANXIETY",
-    keywords: ["qoryapman", "qoryman", "tashvish", "xavotir", "anxious", "worried", "nervous", "panic", "yurak urishi", "qorqyapman"],
+    keywords: ["anxious", "worried", "nervous", "panic", "scared", "afraid", "anxiety", "restless"],
     errorType: "AnxietyOverflowError",
     severity: "HIGH",
     trace: [
@@ -26,14 +26,14 @@ const RULES = [
       "at PresentMoment.access() — permission denied, stuck in future state"
     ],
     fixes: [
-      "4-7-8 nafas olish texnikasini sinab ko'ring",
-      "Xavotirni qog'ozga yozib, real ehtimolini baholang",
-      "5 daqiqa faqat hozirgi lahzaga e'tibor qarating (grounding)"
+      "Try the 4-7-8 breathing technique",
+      "Write down the worry and rate its real likelihood",
+      "Spend 5 minutes grounding yourself in the present moment"
     ]
   },
   {
     id: "ANGER",
-    keywords: ["asabim", "jahlim", "achchiqlanaman", "g'azab", "angry", "furious", "irritated", "asabiylash"],
+    keywords: ["angry", "furious", "irritated", "mad", "frustrated", "rage", "annoyed"],
     errorType: "RageStackOverflow",
     severity: "MEDIUM",
     trace: [
@@ -42,14 +42,14 @@ const RULES = [
       "at CalmState.restore() — rollback failed"
     ],
     fixes: [
-      "Javob berishdan oldin 10 gacha sanang",
-      "Jismoniy faollik bilan energiyani chiqaring (yugurish, yurish)",
-      "Vaziyatdan 15 daqiqaga chetlashib, keyin qayting"
+      "Count to 10 before responding",
+      "Release the energy through physical activity (walk, run)",
+      "Step away from the situation for 15 minutes, then return"
     ]
   },
   {
     id: "SADNESS",
-    keywords: ["xafa", "gamgin", "yigilagim", "sad", "depressed", "down", "yolgiz", "umidsiz", "yomon holatdaman"],
+    keywords: ["sad", "depressed", "down", "lonely", "hopeless", "upset", "crying", "low"],
     errorType: "LowMoodSignal",
     severity: "MEDIUM",
     trace: [
@@ -58,14 +58,14 @@ const RULES = [
       "at Hope.render() — component returned null"
     ],
     fixes: [
-      "Ishonchli inson bilan 10 daqiqa suhbatlashing",
-      "Kichik, bajarish oson bir vazifani belgilang",
-      "Agar bu holat davom etsa, mutaxassisga murojaat qiling"
+      "Talk to someone you trust for 10 minutes",
+      "Set one small, easy-to-complete task",
+      "If this feeling persists, consider reaching out to a professional"
     ]
   },
   {
     id: "OVERWHELM",
-    keywords: ["kop ish", "vaqt yetmayapti", "overwhelmed", "too much", "koplab vazifa", "ulgurmayapman", "bosim"],
+    keywords: ["overwhelmed", "too much", "no time", "can't keep up", "overloaded", "swamped", "pressure"],
     errorType: "TaskQueueOverflow",
     severity: "HIGH",
     trace: [
@@ -74,9 +74,9 @@ const RULES = [
       "at DecisionMaker.select() — too many candidates, deadlock"
     ],
     fixes: [
-      "Vazifalarni Eisenhower matritsasi bo'yicha saralang",
-      "Faqat bugungi 3 ta eng muhim ishni belgilang",
-      "Kerak bo'lsa, birovdan yordam so'rashdan tortinmang"
+      "Sort tasks using the Eisenhower matrix",
+      "Pick only the 3 most important tasks for today",
+      "Don't hesitate to ask for help when needed"
     ]
   }
 ];
@@ -90,9 +90,9 @@ const DEFAULT_RULE = {
     "at Baseline.compare() — within normal range"
   ],
   fixes: [
-    "Hozirgi holatingizni davom ettiring",
-    "Kunlik his-tuyg'ularingizni kuzatib boring",
-    "O'zingizga vaqti-vaqti bilan tanaffus bering"
+    "Keep up your current routine",
+    "Continue tracking your daily emotions",
+    "Give yourself regular breaks throughout the day"
   ]
 };
 

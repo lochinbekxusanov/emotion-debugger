@@ -18,7 +18,7 @@ app.post("/api/debug", (req, res) => {
       status: "ERROR",
       errorType: "EmptyInputException",
       stackTrace: ["at RequestValidator.check() — input string is empty"],
-      fixes: ["Iltimos, hozirgi holatingizni yozing"]
+      fixes: ["Please describe how you're currently feeling"]
     });
   }
 

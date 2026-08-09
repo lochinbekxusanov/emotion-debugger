@@ -4,7 +4,6 @@ const charCount = document.getElementById("charCount");
 const runBtn = document.getElementById("runBtn");
 const terminal = document.getElementById("terminal");
 const statusBadge = document.getElementById("statusBadge");
-const idleCursor = document.getElementById("idleCursor");
 
 function updateGutter() {
   const lines = feelingInput.value.split("\n").length;
@@ -12,7 +11,7 @@ function updateGutter() {
 }
 
 function updateCharCount() {
-  charCount.textContent = `${feelingInput.value.length} belgi`;
+  charCount.textContent = `${feelingInput.value.length} chars`;
 }
 
 feelingInput.addEventListener("input", () => {
@@ -49,7 +48,7 @@ async function renderResult(result) {
   await sleep(200);
 
   if (result.status === "OK") {
-    appendLine(`✔ 0 xato topildi — ${result.errorType}`, "term-mint");
+    appendLine(`✔ 0 errors found — ${result.errorType}`, "term-mint");
   } else {
     appendLine(`✖ ${result.errorType} (severity: ${result.severity})`, "term-error");
   }
@@ -73,7 +72,7 @@ async function handleRun() {
   const text = feelingInput.value.trim();
 
   if (!text) {
-    terminal.innerHTML = `<p class="term-line term-error">✖ EmptyInputException — matn kiritilmagan</p><span class="cursor" id="idleCursor">█</span>`;
+    terminal.innerHTML = `<p class="term-line term-error">✖ EmptyInputException — no text provided</p><span class="cursor" id="idleCursor">█</span>`;
     return;
   }
 
@@ -100,8 +99,8 @@ async function handleRun() {
     statusBadge.textContent = result.status === "ERROR" ? "error" : "ok";
     statusBadge.className = `panel-status ${result.status === "ERROR" ? "status-error" : "status-ok"}`;
   } catch (err) {
-    appendLine("✖ ServerUnreachableError — backend bilan bog'lanib bo'lmadi", "term-error");
-    appendLine("  → backend serverni ishga tushiring (npm start)", "term-mint");
+    appendLine("✖ ServerUnreachableError — could not reach backend", "term-error");
+    appendLine("  → make sure the backend server is running (npm start)", "term-mint");
     statusBadge.textContent = "error";
     statusBadge.className = "panel-status status-error";
   }
